@@ -35,7 +35,8 @@ youtube.com##+js(brave-video-bg-play)
 
 ! Youtube sabr delay fix
 ! Hide the warning popup 
-www.youtube.com###toast:has(> #text-container > yt-formatted-string#text.yt-notification-action-renderer)
+! www.youtube.com###toast:has(> #text-container > yt-formatted-string#text.yt-notification-action-renderer)
+www.youtube.com##.ytSnackbarContainerHost:has-text(Experiencing interruptions?)
 
 ! www.youtube.com##+js(brave-yt-sabr-fix)
 
