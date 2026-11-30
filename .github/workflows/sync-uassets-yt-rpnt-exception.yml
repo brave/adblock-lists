@@ -49,11 +49,17 @@ jobs:
           if git diff --quiet "$GITHUB_SHA" HEAD; then
              exit 0
           fi
-          gh pr view auto/sync-yt-rpnt-exception >/dev/null 2>&1 || gh pr create \
-            --title "Sync brave-unbreak.txt with uAssets quick-fixes" \
-            --body "Automated update after a change to the matching \`rpnt\` rule in uAssets \`filters/quick-fixes.txt\`." \
-            --base master \
-            --head auto/sync-yt-rpnt-exception
+          # Only skip creation when an OPEN PR exists. gh pr view also matches
+          # closed PRs (they keep receiving branch pushes), which would prevent
+          # a new PR from ever being opened after a PR is closed without merging.
+          open_prs=$(gh pr list --head auto/sync-yt-rpnt-exception --state open --json number --jq 'length')
+          if [ "$open_prs" = "0" ]; then
+            gh pr create \
+              --title "Sync brave-unbreak.txt with uAssets quick-fixes" \
+              --body "Automated update after a change to the matching \`rpnt\` rule in uAssets \`filters/quick-fixes.txt\`." \
+              --base master \
+              --head auto/sync-yt-rpnt-exception
+          fi
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
