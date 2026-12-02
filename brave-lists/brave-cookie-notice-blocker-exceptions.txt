@@ -8,3 +8,6 @@
 ! All exceptions *must* be strictly limited to allowing user consent choice.
 ! Do not make the decision on their behalf or adjust any other rules.
 !
+@@||cdn.cookielaw.org/scripttemplates/202403.2.0/otBannerSdk.js$script,domain=verti.de
+verti.de#@##onetrust-banner-sdk
+verti.de#@##onetrust-consent-sdk
