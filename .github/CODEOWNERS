@@ -10,3 +10,7 @@ brave-lists/query-filter.json @brave/list-policy-reviewers
 
 # Brave-critical lists need Shivan and Anton review.
 brave-lists/brave-specific.txt @brave/adblock-brave-specific-filters-team
+
+# Cookie notice blocker exceptions are managed by a specific team.
+# This team may only approve changes that are consistent with internally-documented policy.
+brave-lists/brave-cookie-notice-blocker-exceptions.txt @brave/adblock-brave-cookie-notice-exceptions-team
