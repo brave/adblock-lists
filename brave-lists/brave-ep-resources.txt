@@ -1,0 +1,2 @@
+! resource replacements for EP
+
