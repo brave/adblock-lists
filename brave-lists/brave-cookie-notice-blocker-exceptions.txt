@@ -19,3 +19,9 @@ qatarairways.com#@#+js(set-cookie, cookie_visited, true)
 openbank.de#@#+js(trusted-click-element, button[onclick="onClickRefuseCookies(event)"], , 1000)
 @@||usercentrics.eu^$script,xhr,domain=openbank.de
 fr.wix.com,de.wix.com#@#[data-comp-type="cookie-banner-root-wix"]
+@@||www.leroymerlin.fr/privacy/dist/js/eprivacy.js$script
+@@||geolocation.onetrust.com/cookieconsentpub/$xmlhttprequest,domain=leroymerlin.fr
+@@||cdn.cookielaw.org^$domain=leroymerlin.fr
+leroymerlin.fr#@##onetrust-consent-sdk
+leroymerlin.fr#@##onetrust-banner-sdk
+leroymerlin.fr#@#.onetrust-pc-dark-filter
