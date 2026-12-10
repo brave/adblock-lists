@@ -15,11 +15,15 @@
 @@||cmp.pubtech.ai/124/pubtech-cmp-v2.js$domain=ilgiorno.it|ilrestodelcarlino.it|iltelegrafolivorno.it|lanazione.it|quotidiano.net,badfilter
 @@||securiti.ai^$script,xmlhttprequest,domain=alaskaair.com|hertz.at|hertz.co.uk|hertz.de|hertz.es|hertz.fi|hertz.fr|hertz.ie|hertz.it|hertz.no|hertz.pt|hertz.se|michaels.com,badfilter
 @@||app.termly.io/embed-policy.min.js$domain=help.sanctions.io|jobscan.co|trinityschool.org,badfilter
+@@||ziffstatic.com^*/zdconsent.js$domain=humblebundle.com|ign.com|nintendolife.com|pcmag.com|purexbox.com|pushsquare.com|speedtest.net|timeextension.com,badfilter
+||civiccomputing.com^*/cookieControl-$badfilter
 ! Resources
 /amp-consent-$script,redirect=ampconsent-reject-unblock.js
+/zdconsent.js$script,redirect=zdconsent-reject.js
 ||cmp.inmobi.com^$script,redirect=inmobi-reject.js
 ||usercentrics.eu^$script,redirect=usercentrics-reject.js
 ||cmp.pubtech.ai^$script,redirect=pubtech-reject.js
+||civiccomputing.com^*/cookieControl-$script,redirect=civic-reject-unblock.js
 ||securiti.ai/consent/$script,redirect=securiti-reject.js
 ||app.termly.io/resource-blocker/$script,redirect=termly-reject.js
 ||transcend-cdn.com^$script,redirect=transcend-reject.js
