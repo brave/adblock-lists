@@ -78,6 +78,9 @@
 ! Specific (1p)
 ! opodo.co.uk/opodo.fr
 ||privacy.opodo.$redirect=didomi-reject.js
+||privacy.edreams.$redirect=didomi-reject.js
+||privacy.govoyages.com^$redirect=didomi-reject.js
+||privacy.travellink.$redirect=didomi-reject.js
 ! Webcompat (Accept needed)
 ||cdn.appconsent.io/tcf2-clear/*/core.bundle.js$script,domain=commentcamarche.net|journaldesfemmes.fr|lachainemeteo.com|lefigaro.fr|linternaute.com,redirect=appconsent-accept.js:10
 ||cdn.appconsent.io/tcf2/*/core.bundle.js$script,domain=commentcamarche.net|journaldesfemmes.fr|lachainemeteo.com|lefigaro.fr|linternaute.com,redirect=appconsent-accept.js:10
