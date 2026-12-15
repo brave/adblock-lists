@@ -104,6 +104,8 @@
 ||privacy.edreams.$redirect=didomi-reject.js
 ||privacy.govoyages.com^$redirect=didomi-reject.js
 ||privacy.travellink.$redirect=didomi-reject.js
+! Consentwall
+||sdk.privacy-center.org/*/loader.js$script,redirect=didomi-accept.js:10,domain=9gag.com
 ! Webcompat (Accept needed)
 /otBannerSdk.js$script,important,redirect=onetrust-accept.js:10,domain=volksfreund.de|rp-online.de|ga.de|saarbruecker-zeitung.de|wz.de|aachener-zeitung.de
 /otSDKStub.js$script,redirect=onetrust-accept.js:10,domain=volksfreund.de|rp-online.de|ga.de|saarbruecker-zeitung.de|wz.de|aachener-zeitung.de
