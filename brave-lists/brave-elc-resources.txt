@@ -98,6 +98,7 @@
 ||cookiepro.com^*/gpp.stub.js$script,redirect=onetrust-reject-unblock.js
 ||onetrust.com^*/tcf.stub.js$script,redirect=onetrust-reject-unblock.js
 ||onetrust.com^*/gpp.stub.js$script,redirect=onetrust-reject-unblock.js
+@@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=crunchyroll.com
 ! Specific (1p)
 ! opodo.co.uk/opodo.fr
 ||privacy.opodo.$redirect=didomi-reject.js
