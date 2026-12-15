@@ -90,7 +90,7 @@
 ||transcend-cdn.com^$script,third-party,redirect=transcend-reject.js
 ||fundingchoicesmessages.google.com^$script,third-party,redirect=fundingchoices-reject.js
 ! onetrust
-/otSDKStub.js$script,redirect=onetrust-reject-unblock.js
+! /otSDKStub.js$script,redirect=onetrust-reject-unblock.js
 /otBannerSdk.js$script,redirect=onetrust-reject-unblock.js
 ||cookielaw.org^*/tcf.stub.js$script,redirect=onetrust-reject-unblock.js
 ||cookielaw.org^*/gpp.stub.js$script,redirect=onetrust-reject-unblock.js
@@ -98,7 +98,7 @@
 ||cookiepro.com^*/gpp.stub.js$script,redirect=onetrust-reject-unblock.js
 ||onetrust.com^*/tcf.stub.js$script,redirect=onetrust-reject-unblock.js
 ||onetrust.com^*/gpp.stub.js$script,redirect=onetrust-reject-unblock.js
-@@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=crunchyroll.com
+! @@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=crunchyroll.com
 ! Specific (1p)
 ! opodo.co.uk/opodo.fr
 ||privacy.opodo.$redirect=didomi-reject.js
@@ -109,6 +109,6 @@
 ||sdk.privacy-center.org/*/loader.js$script,redirect=didomi-accept.js:10,domain=9gag.com
 ! Webcompat (Accept needed)
 /otBannerSdk.js$script,important,redirect=onetrust-accept.js:10,domain=volksfreund.de|rp-online.de|ga.de|saarbruecker-zeitung.de|wz.de|aachener-zeitung.de
-/otSDKStub.js$script,redirect=onetrust-accept.js:10,domain=volksfreund.de|rp-online.de|ga.de|saarbruecker-zeitung.de|wz.de|aachener-zeitung.de
+! /otSDKStub.js$script,redirect=onetrust-accept.js:10,domain=volksfreund.de|rp-online.de|ga.de|saarbruecker-zeitung.de|wz.de|aachener-zeitung.de
 ||cdn.appconsent.io/tcf2-clear/*/core.bundle.js$script,domain=commentcamarche.net|journaldesfemmes.fr|lachainemeteo.com|lefigaro.fr|linternaute.com,redirect=appconsent-accept.js:10
 ||cdn.appconsent.io/tcf2/*/core.bundle.js$script,domain=commentcamarche.net|journaldesfemmes.fr|lachainemeteo.com|lefigaro.fr|linternaute.com,redirect=appconsent-accept.js:10
