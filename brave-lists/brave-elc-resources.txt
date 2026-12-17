@@ -18,6 +18,9 @@
 ||cookie-script.com^$third-party,badfilter
 ||cookieinformation.com^$third-party,badfilter
 ||inmobi.com^$third-party,badfilter
+||cookiefirst.com^$third-party,badfilter
+||consent.truste.com^$third-party,badfilter
+||cookietractor.com^$third-party,badfilter
 ||cookiebot.eu^$third-party,badfilter
 ||cookiebot.com^$third-party,badfilter
 ||tarteaucitron.io/load.js$badfilter
@@ -63,6 +66,13 @@
 ||cdn.appconsent.io/tcf2-clear/*/core.bundle.js$script,redirect=appconsent-reject.js:5
 ||cdn.appconsent.io/tcf2/*/core.bundle.js$script,redirect=appconsent-reject.js:5
 ||cmp.inmobi.com^$script,redirect=inmobi-reject.js
+||app.consently.net/consently.js$script,redirect=consently-reject-unblock.js
+||consent.cookiefirst.com/sites/*/consent.js$script,redirect=cookiefirst-reject-unblock.js
+||consent.trustarc.com/notice$script,redirect=trustarc-reject.js
+||consent.truste.com/notice$script,redirect=trustarc-reject.js
+||consent.trustarc.com/v2/notice/$script,redirect=trustarc-reject.js
+||consent.cookiefirst.com/consentBanner.no-autoblock.js$script,redirect=cookiefirst-reject-unblock.js
+||cookietractor.com/cookietractor.js$script,redirect=cookietractor-reject.js
 ||consentmanager.net/delivery/js/semiautomatic.min.js$script,redirect=consentmanager-reject-unblock.js
 ||consentmanager.net/delivery/cmp.php$script,redirect=consentmanager-reject-unblock.js
 ||consentmanager.net/delivery/js/cmp_*.min.js$script,redirect=consentmanager-reject-unblock.js
