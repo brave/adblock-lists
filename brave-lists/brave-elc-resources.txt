@@ -21,6 +21,7 @@
 ||cookiefirst.com^$third-party,badfilter
 ||consent.truste.com^$third-party,badfilter
 ||cookietractor.com^$third-party,badfilter
+||opencmp.net^$script,third-party,badfilter
 ||cookiebot.eu^$third-party,badfilter
 ||cookiebot.com^$third-party,badfilter
 ||tarteaucitron.io/load.js$badfilter
@@ -66,6 +67,8 @@
 ||cdn.appconsent.io/tcf2-clear/*/core.bundle.js$script,redirect=appconsent-reject.js:5
 ||cdn.appconsent.io/tcf2/*/core.bundle.js$script,redirect=appconsent-reject.js:5
 ||cmp.inmobi.com^$script,redirect=inmobi-reject.js
+||components2.corriereobjects.it/rcs_iabtfc2/$script,xmlhttprequest,redirect=rcs-reject.js
+||components2.gazzettaobjects.it/rcs_iabtfc2/$script,xmlhttprequest,redirect=rcs-reject.js
 ||app.consently.net/consently.js$script,redirect=consently-reject-unblock.js
 ||consent.cookiefirst.com/sites/*/consent.js$script,redirect=cookiefirst-reject-unblock.js
 ||consent.trustarc.com/notice$script,redirect=trustarc-reject.js
@@ -78,6 +81,7 @@
 ||consentmanager.net/delivery/js/cmp_*.min.js$script,redirect=consentmanager-reject-unblock.js
 ||consent.cookiebot.eu/uc.js$script,redirect=cookiebot-reject.js
 ||consent.cookiebot.com/uc.js$script,redirect=cookiebot-reject.js
+||opencmp.net/*/cmp-stub-latest.js$script,redirect=opencmp-reject.js
 ||policy.app.cookieinformation.com/uc.js$script,redirect=cookieinformation-reject-unblock.js
 ||cdn.cookie-script.com/s/*.js$script,redirect=cookiescript-reject-unblock.js
 ||geo.cookie-script.com/s/*.js$script,redirect=cookiescript-reject-unblock.js
@@ -118,6 +122,8 @@
 ! Consentwall
 ||sdk.privacy-center.org/*/loader.js$script,redirect=didomi-accept.js:10,domain=9gag.com|m6.fr
 ! Webcompat (Accept needed)
+! https://www.gls-pakete.de/gls-standorte-finden?location=72770 (map)
+||usercentrics.eu^$script,third-party,redirect=usercentrics-reject-unblock.js:10,domain=gls-pakete.de
 /otBannerSdk.js$script,important,redirect=onetrust-accept.js:10,domain=volksfreund.de|rp-online.de|ga.de|saarbruecker-zeitung.de|wz.de|aachener-zeitung.de
 ! /otSDKStub.js$script,redirect=onetrust-accept.js:10,domain=volksfreund.de|rp-online.de|ga.de|saarbruecker-zeitung.de|wz.de|aachener-zeitung.de
 ||cdn.appconsent.io/tcf2-clear/*/core.bundle.js$script,domain=commentcamarche.net|journaldesfemmes.fr|lachainemeteo.com|lefigaro.fr|linternaute.com,redirect=appconsent-accept.js:10
