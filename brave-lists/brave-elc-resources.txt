@@ -21,6 +21,7 @@
 ||cookiefirst.com^$third-party,badfilter
 ||consent.truste.com^$third-party,badfilter
 ||cookietractor.com^$third-party,badfilter
+||opencmp.net^$script,third-party,badfilter
 ||cookiebot.eu^$third-party,badfilter
 ||cookiebot.com^$third-party,badfilter
 ||tarteaucitron.io/load.js$badfilter
