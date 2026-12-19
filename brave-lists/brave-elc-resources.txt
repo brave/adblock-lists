@@ -124,6 +124,8 @@
 ! Webcompat (Accept needed)
 ! https://www.gls-pakete.de/gls-standorte-finden?location=72770 (map)
 ||usercentrics.eu^$script,third-party,redirect=usercentrics-reject-unblock.js:10,domain=gls-pakete.de|euroherz.de
+! consentwall (Accept)
+||usercentrics.eu^$script,third-party,redirect=usercentrics-accept.js:10,domain=sporteurope.tv
 /otBannerSdk.js$script,important,redirect=onetrust-accept.js:10,domain=volksfreund.de|rp-online.de|ga.de|saarbruecker-zeitung.de|wz.de|aachener-zeitung.de
 ! /otSDKStub.js$script,redirect=onetrust-accept.js:10,domain=volksfreund.de|rp-online.de|ga.de|saarbruecker-zeitung.de|wz.de|aachener-zeitung.de
 ||cdn.appconsent.io/tcf2-clear/*/core.bundle.js$script,domain=commentcamarche.net|journaldesfemmes.fr|lachainemeteo.com|lefigaro.fr|linternaute.com,redirect=appconsent-accept.js:10
