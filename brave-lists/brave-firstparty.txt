@@ -108,6 +108,7 @@ www.google.com##[aria-describedby="promo_desc_id"]:has-text(Keep things dark)
 google.com##[jscontroller="HCSvae"]:has-text(Sign in to Google)
 www.google.com##[data-bpc="1"]:has-text(Choose Chrome, the browser built by Google)
 chromewebstore.google.com##[role="dialog"][aria-labelledby="promo-header"]
+ogs.google.com##+js(trusted-click-element, div[data-ogmv]:has([href*="utm_campaign=cws"]) button[data-dismiss="n"])
 google.com##div[jsname="wA2P2b"]:has-text(How helpful were the results)
 ! youtube popups
 www.youtube.com##.YtdTalkToRecsFlowRendererHost:has-text(What hobbies are you interested in developing?)
