@@ -12,6 +12,14 @@ Also see https://github.com/brave/adblock-resources for accompanying resources n
 
 If modifying the `debounce.json` or `clean-urls.json` lists, follow [these instructions](https://github.com/brave/brave-browser/wiki/Debouncing#testing-new-rules) to test your changes locally.
 
+### Generating localhost rules
+
+[tools/gen_localhost_rules.py](tools/gen_localhost_rules.py) prints the localhost and non-routable alias rules used in [brave-lists/brave-specific.txt](brave-lists/brave-specific.txt).
+
+Run it now, within your browser:
+
+[![Generate localhost rules on env.now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/brave/adblock-lists?entrypoint=tools/gen_localhost_rules.py)
+
 ## Adding a new non-adblock list
 
 
