@@ -16,6 +16,8 @@
 ||ccpa.sp-prod.net^$badfilter
 ||ketchcdn.com^$third-party,domain=~chipotle.com|~forbes.com|~southpark.cc.com|~southpark.de|~southparkstudios.com,badfilter
 ||cookie-script.com^$third-party,badfilter
+||consentframework.com^$third-party,badfilter
+||cdn.trustcommander.net/privacy/$script,badfilter
 ||cookieinformation.com^$third-party,badfilter
 ||inmobi.com^$third-party,badfilter
 ||cookiefirst.com^$third-party,badfilter
@@ -69,6 +71,8 @@
 ||cdn.appconsent.io/tcf2-clear/*/core.bundle.js$script,redirect=appconsent-reject.js:5
 ||cdn.appconsent.io/tcf2/*/core.bundle.js$script,redirect=appconsent-reject.js:5
 ||cmp.inmobi.com^$script,redirect=inmobi-reject.js
+||consentframework.com/js/$script,redirect=sirdata-reject-unblock.js
+||cdn.trustcommander.net/privacy/*/privacy_v2_$script,redirect=trustcommander-reject.js
 ||components2.corriereobjects.it/rcs_iabtfc2/$script,xmlhttprequest,redirect=rcs-reject.js
 ||components2.gazzettaobjects.it/rcs_iabtfc2/$script,xmlhttprequest,redirect=rcs-reject.js
 ||app.consently.net/consently.js$script,redirect=consently-reject-unblock.js
