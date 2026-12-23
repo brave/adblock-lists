@@ -22,11 +22,4 @@ openbank.de#@#+js(trusted-click-element, button[onclick="onClickRefuseCookies(ev
 
 fr.wix.com,de.wix.com#@#[data-comp-type="cookie-banner-root-wix"]
 
-@@||www.leroymerlin.fr/privacy/dist/js/eprivacy.js$script
-@@||geolocation.onetrust.com/cookieconsentpub/$xmlhttprequest,domain=leroymerlin.fr
-@@||cdn.cookielaw.org^$domain=leroymerlin.fr
-leroymerlin.fr#@##onetrust-consent-sdk
-leroymerlin.fr#@##onetrust-banner-sdk
-leroymerlin.fr#@#.onetrust-pc-dark-filter
-
 @@||web.cmp.usercentrics.eu^$domain=parship.de
