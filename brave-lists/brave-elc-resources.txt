@@ -24,6 +24,7 @@
 ||consent.truste.com^$third-party,badfilter
 ||cookietractor.com^$third-party,badfilter
 ||opencmp.net^$script,third-party,badfilter
+||clickiocmp.com^$third-party,badfilter
 ||cookiebot.eu^$third-party,badfilter
 ||cookiebot.com^$third-party,badfilter
 ||tarteaucitron.io/load.js$badfilter
@@ -65,6 +66,7 @@
 /cookie-law-info/lite/frontend/js/script.js$script,redirect=cookieyes-wp-reject-unblock.js
 /wp-content/plugins/*/complianz.min.js$script,redirect=complianz-reject.js
 ||ccpa.sp-prod.net/ccpa.js$script,important,redirect=sourcepoint-reject.js
+||ccpa.sp-prod.net/*/ccpa.js$script,important,redirect=sourcepoint-reject.js
 ||cdn.privacy-mgmt.com/ccpa.js$script,important,redirect=sourcepoint-reject.js
 ||cdn-cookieyes.com/client_data/*/script.js$script,redirect=cookieyes-reject-unblock.js
 ||cdn-cookieyes.com/client_data/*/banner.js$script,redirect=cookieyes-reject-unblock.js
@@ -75,6 +77,9 @@
 ||cdn.trustcommander.net/privacy/*/privacy_v2_$script,redirect=trustcommander-reject.js
 ||components2.corriereobjects.it/rcs_iabtfc2/$script,xmlhttprequest,redirect=rcs-reject.js
 ||components2.gazzettaobjects.it/rcs_iabtfc2/$script,xmlhttprequest,redirect=rcs-reject.js
+||components2.rcsobjects.it/rcs_iabtfc2/$script,redirect=rcs-reject.js
+||la7.it/la7_iabtcf2/*index.min.js$script,redirect=rcs-reject.js
+||clickiocmp.com/t/consent_$script,redirect=clickio-reject.js
 ||app.consently.net/consently.js$script,redirect=consently-reject-unblock.js
 ||consent.cookiefirst.com/sites/*/consent.js$script,redirect=cookiefirst-reject-unblock.js
 ||consent.trustarc.com/notice$script,redirect=trustarc-reject.js
@@ -96,8 +101,16 @@
 ||cmp.osano.com/*/osano-*.js$script,redirect=osano-reject.js
 ||ketchcdn.com/web/*/config/*/boot.js$script,redirect=ketch-reject-unblock.js
 ||cdn.iubenda.com/cs/iubenda_cs.js$script,redirect=iubenda-reject-unblock.js
+||cdn.iubenda.com/cs/*/iubenda_cs.js$script,redirect=iubenda-reject-unblock.js
 ||cdn.iubenda.com/cs/tcf/safe-tcf-v2.js$script,redirect=iubenda-reject-unblock.js
+||cdn.iubenda.com/cs/tcf/*/safe-tcf-v2.js$script,redirect=iubenda-reject-unblock.js
 ||cdn.iubenda.com/cookie_solution/safemode/iubenda_cs.js$script,redirect=iubenda-reject-unblock.js
+||cdn.iubenda.com/cs/tcf/stub-v2.js$script,redirect=noopjs
+||cdn.iubenda.com/cs/tcf/*/stub-v2.js$script,redirect=noopjs
+||cdn.iubenda.com/cs/gpp/stub.js$script,redirect=noopjs
+||cdn.iubenda.com/cs/gpp/*/stub.js$script,redirect=noopjs
+||cdn.iubenda.com/cookie_solution/iubenda_cs/core-*.js$script,redirect=iubenda-reject-unblock.js
+||cdn.iubenda.com/cookie_solution/iubenda_cs/*/core-*.js$script,redirect=iubenda-reject-unblock.js
 ||usercentrics.eu^$script,third-party,redirect=usercentrics-reject.js
 ||cmp.pubtech.ai^$script,redirect=pubtech-reject.js
 ||cc.cdn.civiccomputing.com/9/cookieControl-9*.js$script,redirect=civic-reject-unblock.js
