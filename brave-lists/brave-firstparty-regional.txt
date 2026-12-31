@@ -1167,6 +1167,9 @@ diariodecadiz.es,laregion.es##[data-ad-type="list"]
 kompas.com##.gate-kgplus
 kompas.com#@#.video-box-wrap
 !! Italian sites
+calcionapoli1926.it,cittaceleste.it,derbyderbyderby.it,fantamagazine.com,forzaroma.info,golssip.it,ilmilanista.it,mediagol.it,milanistichannel.com,mondoudinese.it,numericalcio.it,padovasport.tv,pianetamilan.it,sosfanta.com,toronews.net,tuttobolognaweb.it,violanews.com##.adv
+calcionapoli1926.it,cittaceleste.it,derbyderbyderby.it,fantamagazine.com,forzaroma.info,golssip.it,ilmilanista.it,mediagol.it,milanistichannel.com,mondoudinese.it,numericalcio.it,padovasport.tv,pianetamilan.it,sosfanta.com,toronews.net,tuttobolognaweb.it,violanews.com##.adv-container
+calcionapoli1926.it,cittaceleste.it,derbyderbyderby.it,fantamagazine.com,forzaroma.info,golssip.it,ilmilanista.it,mediagol.it,milanistichannel.com,mondoudinese.it,numericalcio.it,padovasport.tv,pianetamilan.it,sosfanta.com,toronews.net,tuttobolognaweb.it,violanews.com##.apester-media
 libero.it,tecnologia.libero.it###admputop
 huffingtonpost.it,lastampa.it,repubblica.it###adv-TopLeft
 insella.it###adv-x40
