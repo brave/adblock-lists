@@ -10,6 +10,15 @@
   },
   {
     "include": [
+      "*://www.paypal.com/signin?*"
+   ],
+   "exceptions": [
+      "canvas"
+   ],
+   "issue": "https://github.com/brave/brave-browser/issues/63304"
+  },
+  {
+    "include": [
       "*://www.britishairways.com/*",
       "*://www.ba.com/*"
     ],
