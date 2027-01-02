@@ -21,7 +21,7 @@ youtube.com###items.yt-horizontal-list-renderer > ytd-reel-item-renderer
 youtube.com##.pivot-shorts.pivot-bar-item-tab
 youtube.com##.yt-simple-endpoint[title="Shorts"]
 ! Updated rules
-youtube.com##.ytGridShelfViewModelHost
+youtube.com##.ytGridShelfViewModelHost:has(a[href^="/shorts/"])
 ! Shorts search header button
 youtube.com##.ytChipShapeHost:has-text(Shorts)
 youtube.com##ytm-reel-shelf-renderer
